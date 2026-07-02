@@ -77,7 +77,7 @@ Joblib
 Streamlit
 🚀 Installation
 Clone Repository
-git clone https://github.com/your-username/california-housing-prediction.git
+git clone https://github.com/Abdul-Rehman-5/california-housing-prediction.git
 cd california-housing-prediction
 📦 Install Dependencies
 pip install -r requirements.txt
